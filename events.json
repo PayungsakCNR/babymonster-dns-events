@@ -18,5 +18,12 @@
   {"date": "2026-12-13", "type": "concert", "text": "Sydney"},
   {"date": "2027-01-08", "type": "concert", "text": "Hong Kong AsiaWorld-Arena (day 1)"},
   {"date": "2027-01-09", "type": "concert", "text": "Hong Kong AsiaWorld-Arena (day 2)"},
-  {"date": "2027-01-10", "type": "concert", "text": "Hong Kong AsiaWorld-Arena (day 3)"}
+  {"date": "2027-01-10", "type": "concert", "text": "Hong Kong AsiaWorld-Arena (day 3)"},
+  {"date": "2027-03-11", "type": "concert", "text": "Mexico City Palacio de los Deportes"},
+  {"date": "2027-03-14", "type": "concert", "text": "Bogota El Corazon de Bogota Arena"},
+  {"date": "2027-03-16", "type": "concert", "text": "Santiago Santander Arena"},
+  {"date": "2027-03-18", "type": "concert", "text": "Sao Paulo Suhai Music Hall"},
+  {"date": "2027-03-31", "type": "concert", "text": "London OVO Arena Wembley"},
+  {"date": "2027-04-02", "type": "concert", "text": "Brussels Forest National"},
+  {"date": "2027-04-04", "type": "concert", "text": "Amsterdam AFAS Live"}
 ]
