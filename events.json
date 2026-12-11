@@ -25,5 +25,12 @@
   {"date": "2027-03-18", "type": "concert", "text": "Sao Paulo Suhai Music Hall"},
   {"date": "2027-03-31", "type": "concert", "text": "London OVO Arena Wembley"},
   {"date": "2027-04-02", "type": "concert", "text": "Brussels Forest National"},
-  {"date": "2027-04-04", "type": "concert", "text": "Amsterdam AFAS Live"}
+  {"date": "2027-04-04", "type": "concert", "text": "Amsterdam AFAS Live"},
+  {"date": "2027-04-11", "type": "concert", "text": "Coachella Indio CA (weekend 1)"},
+  {"date": "2027-04-18", "type": "concert", "text": "Coachella Indio CA (weekend 2)"},
+  {"date": "2027-04-24", "type": "concert", "text": "Saitama GMO Arena (encore day 1)"},
+  {"date": "2027-04-25", "type": "concert", "text": "Saitama GMO Arena (encore day 2)"},
+  {"date": "2027-05-07", "type": "concert", "text": "Seoul KSPO Dome (encore day 1)"},
+  {"date": "2027-05-08", "type": "concert", "text": "Seoul KSPO Dome (encore day 2)"},
+  {"date": "2027-05-09", "type": "concert", "text": "Seoul KSPO Dome (encore day 3)"}
 ]
